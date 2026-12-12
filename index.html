@@ -1,0 +1,1858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Milan Kadari | Mechanical Engineer & Researcher</title>
+
+<meta name="description" content="Milan Kadari - Mechanical Engineer and Researcher specializing in robotics, mechatronics, automotive engineering, battery systems, controls and applied artificial intelligence.">
+
+<style>
+
+:root {
+  --navy: #101e33;
+  --blue: #173b61;
+  --teal: #087f8c;
+  --gold: #d9ad61;
+  --light: #f3f6fa;
+  --white: #ffffff;
+  --text: #243447;
+  --muted: #64748b;
+  --border: #dce4ed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--light);
+  color: var(--text);
+  line-height: 1.75;
+}
+
+a {
+  color: var(--teal);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+nav {
+  background: var(--navy);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  border-bottom: 2px solid var(--gold);
+}
+
+.brand {
+  color: white;
+  font-size: 23px;
+  font-weight: 750;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #e2e8f0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.hero {
+  background: linear-gradient(
+    125deg, #101e33, #173b61, #14585f
+  );
+  color: white;
+  padding: 85px 8%;
+}
+
+.hero-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.eyebrow {
+  color: #f1cf92;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 1.1;
+  margin: 15px 0;
+  letter-spacing: -2px;
+}
+
+.hero h2 {
+  color: #d4e6f5;
+  font-size: 23px;
+  font-weight: 400;
+  margin: 15px 0;
+}
+
+.hero p {
+  color: #e2e8f0;
+  max-width: 720px;
+  font-size: 16px;
+}
+
+.portrait {
+  max-width: 300px;
+  margin: auto;
+  padding: 8px;
+  border: 1px solid #d9ad61;
+  border-radius: 150px 150px 24px 24px;
+}
+
+.portrait img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 145px 145px 18px 18px;
+}
+
+.availability {
+  display: inline-block;
+  padding: 7px 14px;
+  background: rgba(255,255,255,0.09);
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 30px;
+  font-size: 13px;
+  color: #d9f9e9;
+  margin-top: 15px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.button {
+  display: inline-block;
+  padding: 11px 20px;
+  border-radius: 7px;
+  background: var(--teal);
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.button.gold {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.button.outline {
+  background: transparent;
+  border: 1px solid #b9d1e4;
+  color: white;
+}
+
+.button:hover {
+  opacity: 0.85;
+  text-decoration: none;
+}
+
+.stats {
+  max-width: 1150px;
+  margin: -25px auto 0;
+  position: relative;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px #13294015;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 25px;
+  text-align: center;
+}
+
+.stat strong {
+  font-size: 32px;
+  color: var(--blue);
+  display: block;
+}
+
+.stat span {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 28px;
+}
+
+section {
+  padding: 65px 0 20px;
+}
+
+.section-label {
+  color: var(--teal);
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: 750;
+  text-transform: uppercase;
+}
+
+.section-title {
+  color: var(--navy);
+  font-size: 34px;
+  line-height: 1.25;
+  margin: 8px 0 25px;
+}
+
+.section-intro {
+  color: var(--muted);
+  max-width: 850px;
+  margin-bottom: 25px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 26px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px #10233d12;
+}
+
+.card h3 {
+  color: var(--blue);
+  line-height: 1.4;
+  margin: 8px 0 12px;
+}
+
+.card p {
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.card-number {
+  color: var(--teal);
+  font-size: 26px;
+  font-weight: 750;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 15px;
+}
+
+.tag {
+  background: #eaf2f7;
+  color: #234969;
+  border-radius: 5px;
+  font-size: 12px;
+  padding: 5px 9px;
+}
+
+.timeline {
+  border-left: 3px solid var(--teal);
+  margin-left: 8px;
+  padding-left: 25px;
+}
+
+.timeline-item {
+  position: relative;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -35px;
+  top: 30px;
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+  background: var(--teal);
+  border: 3px solid var(--light);
+}
+
+.timeline-item h3 {
+  color: var(--blue);
+  margin: 0;
+  font-size: 21px;
+}
+
+.date {
+  color: var(--teal);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.timeline-item ul {
+  padding-left: 20px;
+  margin-bottom: 0;
+  font-size: 15px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.filter {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 9px 15px;
+  color: var(--blue);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.filter.active {
+  background: var(--blue);
+  color: white;
+}
+
+.project {
+  border-top: 4px solid var(--teal);
+}
+
+.project.hidden {
+  display: none;
+}
+
+.project-type {
+  color: var(--teal);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.publication {
+  background: white;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--teal);
+  border-radius: 8px;
+  margin-bottom: 14px;
+  padding: 22px 25px;
+}
+
+.publication h3 {
+  margin: 5px 0 8px;
+  color: var(--blue);
+  font-size: 19px;
+}
+
+.publication p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.publication-status {
+  color: var(--teal);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.skill-card h3 {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+}
+
+.contact-panel {
+  background: linear-gradient(120deg, #101e33, #173b61);
+  color: white;
+  border-radius: 15px;
+  padding: 45px;
+  margin-bottom: 65px;
+}
+
+.contact-panel h2 {
+  color: white;
+  margin-top: 0;
+  font-size: 32px;
+}
+
+.contact-panel p {
+  color: #dce6f3;
+}
+
+footer {
+  background: var(--navy);
+  color: #b7c9dc;
+  padding: 30px;
+  text-align: center;
+  font-size: 13px;
+}
+
+footer a {
+  color: #e5bd7b;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-container {
+    gap: 30px;
+  }
+
+  .stats {
+    margin: 0;
+    border-radius: 0;
+  }
+}
+
+@media (max-width: 650px) {
+  .hero {
+    padding: 45px 24px;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+  }
+
+  .portrait {
+    grid-row: 1;
+    max-width: 200px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .section-title {
+    font-size: 27px;
+  }
+
+  .contact-panel {
+    padding: 25px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+  <a class="brand" href="#home">MILAN KADARI</a>
+
+  <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#publications">Publications</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HOMEPAGE -->
+
+<header class="hero" id="home">
+
+<div class="hero-container">
+
+<div>
+
+<div class="eyebrow">
+Engineering · Innovation · Research
+</div>
+
+<h1>Milan Kadari</h1>
+
+<h2>
+Mechanical Engineer & Interdisciplinary Researcher
+</h2>
+
+<p>
+Graduate Research Assistant | University of Michigan–Flint
+</p>
+
+<p>
+Bridging mechanical engineering, robotics, mechatronics,
+intelligent sensing, computational modeling, automotive
+engineering and energy systems to develop practical,
+reliable and innovative engineering solutions.
+</p>
+
+<div class="availability">
+Open to engineering, R&amp;D and funded PhD opportunities
+</div>
+
+<div class="buttons">
+
+<a class="button gold"
+href="Milan_Kadari_Public_CV.pdf"
+target="_blank">
+View CV / Resume
+</a>
+
+<a class="button outline"
+href="https://scholar.google.com/citations?user=LDvxVpYAAAAJ"
+target="_blank">
+Google Scholar
+</a>
+
+<a class="button outline"
+href="https://www.linkedin.com/in/milan-kadari"
+target="_blank">
+LinkedIn
+</a>
+
+<a class="button outline"
+href="https://github.com/kadarimilan23"
+target="_blank">
+GitHub
+</a>
+
+</div>
+</div>
+
+<div class="portrait">
+
+<img
+src="6101A8C8-DCF5-4F85-B499-37F0B4778F36.webp"
+alt="Professional portrait of Milan Kadari">
+
+</div>
+
+</div>
+</header>
+
+<!-- PROFILE HIGHLIGHTS -->
+
+<div class="stats">
+
+<div class="stat">
+<strong>6</strong>
+<span>Research Works</span>
+</div>
+
+<div class="stat">
+<strong>2</strong>
+<span>ASME IMECE Papers</span>
+</div>
+
+<div class="stat">
+<strong>9</strong>
+<span>Featured Engineering Projects</span>
+</div>
+
+<div class="stat">
+<strong>1.5+</strong>
+<span>Years of Graduate Research</span>
+</div>
+
+</div>
+
+<main class="container">
+
+<!-- ABOUT ME -->
+
+<section id="about">
+
+<div class="section-label">Professional Profile</div>
+
+<h2 class="section-title">About Me</h2>
+
+<div class="card">
+
+<p>
+I am a mechanical engineer and interdisciplinary researcher
+with graduate training at the University of Michigan–Flint
+and a bachelor's degree in Mechanical Engineering from
+Visvesvaraya Technological University, India.
+</p>
+
+<p>
+My background combines academic research, industrial
+engineering, experimental testing, computer-aided
+engineering, automation, intelligent sensing and
+computational analysis. I have worked on instrumented
+vehicle platforms, automotive safety simulations,
+wearable motion sensing, mechanical system modeling,
+industrial control systems and energy-related technologies.
+</p>
+
+<p>
+At the University of Michigan–Flint, my graduate research
+has focused on multimodal vehicle and tire sensing,
+machine-learning-supported road surface monitoring,
+and multi-segment human motion analysis. These research
+activities have contributed to two accepted manuscripts
+at the ASME International Mechanical Engineering Congress
+and Exposition 2026, including one as first author.
+</p>
+
+<p>
+My industry background includes automotive CAE and
+simulation at Autoliv, industrial automation at Aqmenz
+Automation, and thermal system development experience
+at Uravu Labs.
+</p>
+
+<p>
+I am particularly interested in developing intelligent
+engineering systems that combine physical modeling,
+experimental validation, robotics, control theory and
+data-driven methods. My future research interests include
+AI-assisted robotic systems, battery management,
+thermal modeling, advanced energy storage, and
+learning-enabled estimation and control.
+</p>
+
+<p>
+I am actively exploring full-time engineering and R&amp;D
+opportunities as well as funded doctoral research
+positions where I can contribute my interdisciplinary
+engineering background.
+</p>
+
+</div>
+</section>
+
+<!-- AREAS OF EXPERTISE -->
+
+<section id="expertise">
+
+<div class="section-label">Multidisciplinary Engineering</div>
+
+<h2 class="section-title">Areas of Expertise</h2>
+
+<div class="grid">
+
+<article class="card">
+<div class="card-number">01</div>
+<h3>Mechanical Engineering</h3>
+<p>
+Mechanical design, structural dynamics, finite element
+analysis, CAD/CAE, prototype development, manufacturing
+and experimental validation.
+</p>
+</article>
+
+<article class="card">
+<div class="card-number">02</div>
+<h3>Robotics & Mechatronics</h3>
+<p>
+Robot kinematics and dynamics, mechanism design,
+sensor-actuator integration, embedded control and
+robotic system modeling. Research interests include
+parallel and bio-inspired robotics.
+</p>
+</article>
+
+<article class="card">
+<div class="card-number">03</div>
+<h3>Battery & Energy Systems</h3>
+<p>
+Battery pack sizing, electrical and thermal modeling,
+Simscape Battery, state-of-charge fundamentals,
+energy storage and battery management systems.
+</p>
+</article>
+
+<article class="card">
+<div class="card-number">04</div>
+<h3>Automotive Engineering</h3>
+<p>
+Vehicle testing, tire-road dynamics, crash simulation,
+CAN communication, instrumentation, data acquisition
+and intelligent mobility.
+</p>
+</article>
+
+<article class="card">
+<div class="card-number">05</div>
+<h3>Controls & Automation</h3>
+<p>
+PLC programming, ladder logic, Arduino, feedback
+control, industrial communication, PID control and
+MPC and LQR fundamentals.
+</p>
+</article>
+
+<article class="card">
+<div class="card-number">06</div>
+<h3>AI & Computational Research</h3>
+<p>
+Scientific computing, signal processing, feature
+extraction, machine-learning-supported analysis,
+numerical optimization and experimental system
+modeling.
+</p>
+</article>
+
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section id="experience">
+
+<div class="section-label">Academic & Industrial Background</div>
+
+<h2 class="section-title">Professional Experience</h2>
+
+<div class="timeline">
+
+<article class="timeline-item">
+
+<div class="date">January 2025 – Present</div>
+
+<h3>Graduate Research Assistant</h3>
+
+<strong>
+Mobility & Intelligent Systems Lab,
+University of Michigan–Flint
+</strong>
+
+<ul>
+
+<li>
+Develop and validate an instrumented Lincoln MKZ research
+vehicle for real-time road surface monitoring.
+</li>
+
+<li>
+Integrate tire-embedded infrared temperature sensors,
+pressure sensors, GPS, microphones, accelerometers,
+video and data acquisition hardware.
+</li>
+
+<li>
+Decode CAN 2.0A and DBC signals using PEAK PCAN tools.
+</li>
+
+<li>
+Develop MATLAB, Python and LabVIEW workflows for
+sensor synchronization, FFT, PSD and feature extraction.
+</li>
+
+<li>
+Support machine-learning-based road surface classification
+and experimental system validation.
+</li>
+
+<li>
+Co-author of an accepted ASME IMECE 2026 manuscript.
+</li>
+
+</ul>
+</article>
+
+<article class="timeline-item">
+
+<div class="date">2025 – Present</div>
+
+<h3>Graduate Research Assistant</h3>
+
+<strong>
+Human Motion & Balance Research,
+University of Michigan–Flint
+</strong>
+
+<ul>
+
+<li>
+Analyze multi-segment human motion using six wearable
+inertial measurement units.
+</li>
+
+<li>
+Process synchronized acceleration signals across
+standardized clinical balance tasks.
+</li>
+
+<li>
+Apply Butterworth filtering, RMS, jerk, FFT, PSD,
+spectral energy and statistical analysis.
+</li>
+
+<li>
+Investigate dynamic responses and postural stability
+among older adults.
+</li>
+
+<li>
+Develop inverted-pendulum models for biomechanical
+system analysis.
+</li>
+
+<li>
+First author of an accepted ASME IMECE 2026 manuscript.
+</li>
+
+</ul>
+</article>
+
+<article class="timeline-item">
+
+<div class="date">March 2023 – March 2024</div>
+
+<h3>CAE Engineer</h3>
+
+<strong>Autoliv India Pvt. Ltd. — Bengaluru, India</strong>
+
+<ul>
+
+<li>
+Developed automotive safety-system simulation models
+using HyperWorks and ANSYS.
+</li>
+
+<li>
+Performed crash-performance and dynamic-loading analysis.
+</li>
+
+<li>
+Correlated numerical simulations with physical test data.
+</li>
+
+<li>
+Collaborated with testing and manufacturing teams
+on engineering validation and reliability.
+</li>
+
+<li>
+Prepared technical reports and supported structured
+engineering troubleshooting.
+</li>
+
+</ul>
+</article>
+
+<article class="timeline-item">
+
+<div class="date">October 2022 – January 2023</div>
+
+<h3>Junior Engineering Intern</h3>
+
+<strong>Uravu Labs — India</strong>
+
+<ul>
+
+<li>
+Supported development and testing of atmospheric
+water generation systems.
+</li>
+
+<li>
+Investigated thermal performance, operational
+efficiency and system reliability.
+</li>
+
+<li>
+Assisted experimental troubleshooting and
+equipment development.
+</li>
+
+</ul>
+</article>
+
+<article class="timeline-item">
+
+<div class="date">August 2022 – October 2022</div>
+
+<h3>Industrial Automation Intern</h3>
+
+<strong>Aqmenz Automation Pvt. Ltd. — Bengaluru, India</strong>
+
+<ul>
+
+<li>
+Developed PLC ladder-logic programs for industrial
+monitoring and automation.
+</li>
+
+<li>
+Worked with sensors, actuators and electrical
+interfacing.
+</li>
+
+<li>
+Supported process control and hardware troubleshooting.
+</li>
+
+</ul>
+</article>
+
+<article class="timeline-item">
+
+<div class="date">University Employment</div>
+
+<h3>Assistant Facilities Supervisor</h3>
+
+<strong>
+Recreation Center, University of Michigan–Flint
+</strong>
+
+<ul>
+
+<li>
+Support daily facility operations and equipment checks.
+</li>
+
+<li>
+Assist customers, coordinate operational activities
+and prepare incident reports.
+</li>
+
+<li>
+Develop leadership, teamwork and professional
+communication skills.
+</li>
+
+</ul>
+</article>
+
+</div>
+</section>
+
+<!-- PROJECT PORTFOLIO -->
+
+<section id="projects">
+
+<div class="section-label">Research & Development</div>
+
+<h2 class="section-title">Engineering Projects</h2>
+
+<p class="section-intro">
+A multidisciplinary collection of graduate research,
+engineering prototypes, computational models and
+automation projects.
+</p>
+
+<div class="filters">
+
+<button class="filter active"
+onclick="filterProjects('all', this)">
+All Projects
+</button>
+
+<button class="filter"
+onclick="filterProjects('mechanical', this)">
+Mechanical
+</button>
+
+<button class="filter"
+onclick="filterProjects('robotics', this)">
+Robotics & Controls
+</button>
+
+<button class="filter"
+onclick="filterProjects('energy', this)">
+Energy & Batteries
+</button>
+
+<button class="filter"
+onclick="filterProjects('automotive', this)">
+Automotive
+</button>
+
+<button class="filter"
+onclick="filterProjects('ai', this)">
+AI & Research
+</button>
+
+</div>
+
+<div class="grid">
+
+<article class="card project"
+data-category="automotive mechanical ai">
+
+<div class="project-type">Graduate Research · 2026</div>
+
+<h3>Intelligent Road Surface Monitoring</h3>
+
+<p>
+Multimodal vehicle sensing using tire-embedded temperature
+and pressure sensors, GPS, acoustic and vibration sensing,
+and machine-learning-based road classification.
+</p>
+
+<p>
+Research platform: Lincoln MKZ instrumented vehicle.
+</p>
+
+<div class="tags">
+<span class="tag">CAN Bus</span>
+<span class="tag">Python</span>
+<span class="tag">LabVIEW</span>
+<span class="tag">Machine Learning</span>
+</div>
+
+</article>
+
+<article class="card project"
+data-category="robotics mechanical ai">
+
+<div class="project-type">Graduate Research · 2026</div>
+
+<h3>Human Motion & Postural Stability</h3>
+
+<p>
+Multi-segment IMU signal analysis using distributed
+wearable sensors to evaluate postural stability and
+balance performance among older adults.
+</p>
+
+<p>
+First-author research accepted at ASME IMECE 2026.
+</p>
+
+<div class="tags">
+<span class="tag">MATLAB</span>
+<span class="tag">IMU</span>
+<span class="tag">Signal Processing</span>
+<span class="tag">Biomechanics</span>
+</div>
+
+</article>
+
+<article class="card project"
+data-category="energy automotive mechanical">
+
+<div class="project-type">Graduate Engineering Project</div>
+
+<h3>EV Battery Pack Design & Modeling</h3>
+
+<p>
+Battery pack sizing, series-parallel configuration,
+voltage and power analysis, electrical equivalent
+circuit modeling and thermal operating conditions.
+</p>
+
+<p>
+Modeling and simulation using MATLAB and
+MathWorks Simscape Battery.
+</p>
+
+<div class="tags">
+<span class="tag">BMS</span>
+<span class="tag">Simscape Battery</span>
+<span class="tag">SOC</span>
+<span class="tag">Thermal Modeling</span>
+</div>
+
+</article>
+
+<article class="card project"
+data-category="robotics mechanical ai">
+
+<div class="project-type">Independent Study · EGR 591</div>
+
+<h3>Inverted Pendulum Biomechanical Modeling</h3>
+
+<p>
+Mathematical modeling of human postural stability using
+single- and double-link inverted pendulum systems,
+IMU orientation and control-oriented analysis.
+</p>
+
+<p>
+Investigates angular motion, joint torque, energy
+and center-of-mass displacement estimates.
+</p>
+
+<div class="tags">
+<span class="tag">Dynamics</span>
+<span class="tag">PD Control</span>
+<span class="tag">MATLAB</span>
+<span class="tag">System Modeling</span>
+</div>
+
+</article>
+
+<article class="card project"
+data-category="robotics mechanical">
+
+<div class="project-type">Robotics & Automation Laboratory</div>
+
+<h3>PLC-Based Automation & Control</h3>
+
+<p>
+Development and testing of industrial ladder-logic
+programs with relays, sensors, actuators, push buttons,
+communication interfaces and automation interlocks.
+</p>
+
+<div class="tags">
+<span class="tag">PLC</span>
+<span class="tag">CCW</span>
+<span class="tag">EtherNet/IP</span>
+<span class="tag">Automation</span>
+</div>
+
+</article>
+
+<article class="card project"
+data-category="robotics mechanical">
+
+<div class="project-type">Engineering Prototype · 2024</div>
+
+<h3>Portable Tensile Testing Machine</h3>
+
+<p>
+Design and fabrication of a compact polymer tensile
+testing machine using an Arduino Uno, stepper motor,
+load cell, mechanical frame and 3D-printed components.
+</p>
+
+<div class="tags">
+<span class="tag">SolidWorks</span>
+<span class="tag">Arduino</span>
+<span class="tag">3D Printing</span>
+<span class="tag">Mechanical Design</span>
+</div>
+
+</article>
+
+<article class="card project"
+data-category="mechanical robotics energy">
+
+<div class="project-type">Mechanical Design · 2024</div>
+
+<h3>Design & Analysis of a Pneumatic Engine</h3>
+
+<p>
+Development of a compressed-air-powered mechanism
+utilizing pneumatic actuation and rack-and-pinion
+motion conversion to investigate alternative
+mechanical power systems.
+</p>
+
+<div class="tags">
+<span class="tag">Pneumatics</span>
+<span class="tag">Mechanisms</span>
+<span class="tag">CAD</span>
+<span class="tag">Dynamics</span>
+</div>
+
+</article>
+
+<article class="card project"
+data-category="robotics mechanical">
+
+<div class="project-type">Automation & Process Control · 2023</div>
+
+<h3>Oxygen Concentration Generator Using PSA</h3>
+
+<p>
+Development of an instrumented pressure swing
+adsorption system incorporating pressure and oxygen
+sensing, automated valves and control logic.
+</p>
+
+<div class="tags">
+<span class="tag">PSA</span>
+<span class="tag">Instrumentation</span>
+<span class="tag">PLC</span>
+<span class="tag">Arduino</span>
+</div>
+
+</article>
+
+<article class="card project"
+data-category="energy mechanical">
+
+<div class="project-type">Renewable Energy Research · 2024</div>
+
+<h3>Biophotovoltaic Power Generation</h3>
+
+<p>
+Experimental development and evaluation of a
+biological energy conversion system, focusing on
+prototype development, instrumentation and
+power generation.
+</p>
+
+<div class="tags">
+<span class="tag">Renewable Energy</span>
+<span class="tag">Power Generation</span>
+<span class="tag">Experimentation</span>
+</div>
+
+</article>
+
+</div>
+</section>
+
+<!-- PUBLICATIONS -->
+
+<section id="publications">
+
+<div class="section-label">Scientific Contributions</div>
+
+<h2 class="section-title">Research Publications</h2>
+
+<p class="section-intro">
+Journal publications and accepted international
+conference manuscripts covering mechanical systems,
+intelligent mobility, biomechanics and energy technologies.
+</p>
+
+<article class="publication">
+
+<div class="publication-status">
+2026 · ASME IMECE · First Author
+</div>
+
+<h3>
+Multi-Segment IMU Signal Analysis and Evaluation
+in Postural Stability for Older Adults
+</h3>
+
+<p>
+M. Kadari, A. Mohamed, F. Mazumder, S. Conklin,
+L. Zhu, C. Larson, T.-C. Liao, C. Tang and N. S. Miller.
+</p>
+
+<p>
+ASME International Mechanical Engineering Congress
+and Exposition, Vancouver, Canada.
+</p>
+
+<p>
+Accepted conference manuscript.
+Official DOI to be added when available.
+</p>
+
+</article>
+
+<article class="publication">
+
+<div class="publication-status">
+2026 · ASME IMECE · Co-author
+</div>
+
+<h3>
+Multimodal Vehicle and Tire-Embedded Sensing
+for Real-Time Road Surface Monitoring Using
+Machine Learning
+</h3>
+
+<p>
+A. Irshayyid, M. Kadari, A. Angdembe, R. Hatasen,
+L. Zhu, J. Chen and M. Burzo.
+</p>
+
+<p>
+ASME International Mechanical Engineering Congress
+and Exposition, Vancouver, Canada.
+</p>
+
+<p>
+Accepted conference manuscript.
+Official DOI to be added when available.
+</p>
+
+</article>
+
+<article class="publication">
+
+<div class="publication-status">2024 · Journal Article</div>
+
+<h3>
+Development of Biophotovoltaic System for Power Generation
+</h3>
+
+<p>Milan Kadari</p>
+
+<p>
+International Journal of Advance Research,
+Ideas and Innovations in Technology.
+</p>
+
+</article>
+
+<article class="publication">
+
+<div class="publication-status">2024 · Journal Article</div>
+
+<h3>
+Design, Analysis, and Working of a Pneumatic Engine
+</h3>
+
+<p>Milan Kadari</p>
+
+<p>
+Journal of Emerging Technologies and Innovative Research
+(JETIR), Volume 11.
+</p>
+
+</article>
+
+<article class="publication">
+
+<div class="publication-status">2024 · Journal Article</div>
+
+<h3>
+Design and Fabrication of Portable Tensile Testing
+Machine for Polymers
+</h3>
+
+<p>Milan Kadari</p>
+
+<p>
+International Journal for Multidisciplinary Research
+(IJFMR), Volume 6, Issue 3.
+</p>
+
+</article>
+
+<article class="publication">
+
+<div class="publication-status">2023 · Journal Article</div>
+
+<h3>
+Oxygen Concentration Generator Using PSA
+</h3>
+
+<p>
+R. Kulkarni, M. Kadari, B. Timilsena,
+F. Khan and M. Z. Hussain.
+</p>
+
+<p>
+Journal of Emerging Technologies and Innovative
+Research (JETIR), Volume 10, Issue 4.
+</p>
+
+</article>
+
+<a class="button"
+href="https://scholar.google.com/citations?user=LDvxVpYAAAAJ"
+target="_blank">
+View Complete Google Scholar Profile
+</a>
+
+</section>
+
+<!-- TECHNICAL SKILLS -->
+
+<section id="skills">
+
+<div class="section-label">Engineering Toolkit</div>
+
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="grid">
+
+<article class="card skill-card">
+
+<h3>CAD, CAE & Mechanical Design</h3>
+
+<div class="tags">
+<span class="tag">SolidWorks</span>
+<span class="tag">Fusion 360</span>
+<span class="tag">ANSYS</span>
+<span class="tag">HyperWorks</span>
+<span class="tag">FEA</span>
+<span class="tag">Crash Simulation</span>
+<span class="tag">Structural Dynamics</span>
+<span class="tag">3D Printing</span>
+<span class="tag">Prototyping</span>
+<span class="tag">Model Validation</span>
+</div>
+
+</article>
+
+<article class="card skill-card">
+
+<h3>Programming & Computational Analysis</h3>
+
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">MATLAB</span>
+<span class="tag">Simulink</span>
+<span class="tag">C</span>
+<span class="tag">C++</span>
+<span class="tag">LabVIEW</span>
+<span class="tag">Microsoft Excel</span>
+<span class="tag">Numerical Methods</span>
+<span class="tag">Data Visualization</span>
+<span class="tag">Data Structures</span>
+</div>
+
+</article>
+
+<article class="card skill-card">
+
+<h3>Robotics & Control Engineering</h3>
+
+<div class="tags">
+<span class="tag">Robot Kinematics</span>
+<span class="tag">Robot Dynamics</span>
+<span class="tag">Mechanism Design</span>
+<span class="tag">PID Control</span>
+<span class="tag">PD Control</span>
+<span class="tag">MPC Fundamentals</span>
+<span class="tag">LQR Fundamentals</span>
+<span class="tag">Feedback Systems</span>
+<span class="tag">Numerical Optimization</span>
+</div>
+
+</article>
+
+<article class="card skill-card">
+
+<h3>Battery & Thermal Engineering</h3>
+
+<div class="tags">
+<span class="tag">Simscape Battery</span>
+<span class="tag">Battery Pack Design</span>
+<span class="tag">Battery Management</span>
+<span class="tag">SOC Estimation Fundamentals</span>
+<span class="tag">Equivalent Circuit Models</span>
+<span class="tag">Thermal Modeling</span>
+<span class="tag">Thermodynamics</span>
+<span class="tag">Heat Transfer</span>
+<span class="tag">Energy Storage</span>
+</div>
+
+</article>
+
+<article class="card skill-card">
+
+<h3>Instrumentation & Data Acquisition</h3>
+
+<div class="tags">
+<span class="tag">CAN 2.0A</span>
+<span class="tag">DBC Decoding</span>
+<span class="tag">PCAN-USB</span>
+<span class="tag">PCAN-Explorer</span>
+<span class="tag">NI DAQ</span>
+<span class="tag">IMU Sensors</span>
+<span class="tag">Accelerometers</span>
+<span class="tag">GPS</span>
+<span class="tag">Load Cells</span>
+<span class="tag">Pressure Sensors</span>
+<span class="tag">Temperature Sensors</span>
+<span class="tag">Microphones</span>
+</div>
+
+</article>
+
+<article class="card skill-card">
+
+<h3>Automation & Embedded Systems</h3>
+
+<div class="tags">
+<span class="tag">PLC Programming</span>
+<span class="tag">Ladder Logic</span>
+<span class="tag">CCW</span>
+<span class="tag">EtherNet/IP</span>
+<span class="tag">Arduino Uno</span>
+<span class="tag">Actuators</span>
+<span class="tag">Electrical Interfacing</span>
+<span class="tag">Industrial Interlocks</span>
+<span class="tag">Hardware Integration</span>
+<span class="tag">Troubleshooting</span>
+</div>
+
+</article>
+
+<article class="card skill-card">
+
+<h3>Signal Processing & Applied AI</h3>
+
+<div class="tags">
+<span class="tag">FFT</span>
+<span class="tag">PSD</span>
+<span class="tag">Butterworth Filtering</span>
+<span class="tag">Feature Extraction</span>
+<span class="tag">Time-Series Analysis</span>
+<span class="tag">Data Synchronization</span>
+<span class="tag">Statistical Analysis</span>
+<span class="tag">Machine Learning Fundamentals</span>
+<span class="tag">Sensor Data Analysis</span>
+</div>
+
+</article>
+
+<article class="card skill-card">
+
+<h3>Testing & Engineering Validation</h3>
+
+<div class="tags">
+<span class="tag">Vehicle Field Testing</span>
+<span class="tag">Experimental Design</span>
+<span class="tag">Calibration</span>
+<span class="tag">Vibration Analysis</span>
+<span class="tag">Dynamic Loading</span>
+<span class="tag">Model-to-Test Correlation</span>
+<span class="tag">System Validation</span>
+<span class="tag">Prototype Testing</span>
+</div>
+
+</article>
+
+<article class="card skill-card">
+
+<h3>Research & Professional Skills</h3>
+
+<div class="tags">
+<span class="tag">Literature Review</span>
+<span class="tag">Technical Writing</span>
+<span class="tag">Scientific Research</span>
+<span class="tag">Research Presentation</span>
+<span class="tag">Project Coordination</span>
+<span class="tag">Team Leadership</span>
+<span class="tag">Mentoring</span>
+<span class="tag">Interdisciplinary Collaboration</span>
+</div>
+
+</article>
+
+</div>
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+<div class="section-label">Academic Qualifications</div>
+
+<h2 class="section-title">Education</h2>
+
+<div class="timeline">
+
+<article class="timeline-item">
+
+<div class="date">January 2025 – December 2026 (Expected)</div>
+
+<h3>Master of Science in Mechanical Engineering</h3>
+
+<strong>University of Michigan–Flint, USA</strong>
+
+<p>Graduate Research Assistant</p>
+
+<p><strong>Relevant graduate coursework:</strong></p>
+
+<div class="tags">
+<span class="tag">Robotics</span>
+<span class="tag">Advanced Dynamics and Control</span>
+<span class="tag">Energy Storage and Battery Management</span>
+<span class="tag">Advanced Thermodynamics</span>
+<span class="tag">Noise and Vibration</span>
+<span class="tag">Advanced Engineering Analysis</span>
+<span class="tag">Independent Study</span>
+</div>
+
+</article>
+
+<article class="timeline-item">
+
+<div class="date">July 2019 – June 2023</div>
+
+<h3>Bachelor of Engineering in Mechanical Engineering</h3>
+
+<strong>
+Visvesvaraya Technological University, India
+</strong>
+
+<p>College Topper | Department Champion</p>
+
+<p><strong>Relevant undergraduate coursework:</strong></p>
+
+<div class="tags">
+<span class="tag">Dynamics of Machines</span>
+<span class="tag">Control Engineering</span>
+<span class="tag">Finite Element Methods</span>
+<span class="tag">CAD/CAM</span>
+<span class="tag">Additive Manufacturing</span>
+<span class="tag">Python Programming</span>
+<span class="tag">C Programming</span>
+<span class="tag">Data Structures and Algorithms</span>
+</div>
+
+</article>
+
+</div>
+</section>
+
+<!-- CERTIFICATIONS AND ACHIEVEMENTS -->
+
+<section id="achievements">
+
+<div class="section-label">Recognition & Development</div>
+
+<h2 class="section-title">Certifications & Achievements</h2>
+
+<div class="grid">
+
+<article class="card">
+<h3>MathWorks Simscape Battery</h3>
+<p>
+Certificate of completion in battery modeling
+and simulation using MathWorks Simscape Battery.
+</p>
+</article>
+
+<article class="card">
+<h3>ASME IMECE 2026</h3>
+<p>
+International research conference in Vancouver,
+Canada. Two accepted research manuscripts,
+including one as first author.
+</p>
+</article>
+
+<article class="card">
+<h3>College Topper</h3>
+<p>
+Academic recognition during undergraduate
+Mechanical Engineering studies.
+</p>
+</article>
+
+<article class="card">
+<h3>Department Champion</h3>
+<p>
+Recognition in the Mechanical Engineering department
+during undergraduate studies.
+</p>
+</article>
+
+<article class="card">
+<h3>Best Sportsperson of the Year</h3>
+<p>
+Awarded in 2023, reflecting commitment to teamwork,
+discipline and athletic achievement.
+</p>
+</article>
+
+<article class="card">
+<h3>Teaching & Community Leadership</h3>
+<p>
+Experience teaching mathematics and calculus to
+high-school students in Nepal, along with community
+volunteering and COVID-19 relief support.
+</p>
+</article>
+
+</div>
+</section>
+
+<!-- RESEARCH INTERESTS -->
+
+<section id="research-interests">
+
+<div class="section-label">Future Research Directions</div>
+
+<h2 class="section-title">Research Interests</h2>
+
+<div class="card">
+
+<p>
+I am interested in interdisciplinary research at the
+intersection of mechanical engineering, electrical
+systems, computer science and applied artificial
+intelligence.
+</p>
+
+<div class="tags">
+<span class="tag">Intelligent Mechanical Systems</span>
+<span class="tag">Robotics and Mechatronics</span>
+<span class="tag">Parallel Robotics</span>
+<span class="tag">Bio-Inspired Robotics</span>
+<span class="tag">Advanced Control Systems</span>
+<span class="tag">Battery Management Systems</span>
+<span class="tag">Thermal Energy Systems</span>
+<span class="tag">Energy Storage Technologies</span>
+<span class="tag">AI-Assisted Engineering</span>
+<span class="tag">Learning-Enabled Estimation</span>
+<span class="tag">Autonomous and Intelligent Vehicles</span>
+<span class="tag">Multimodal Sensing</span>
+<span class="tag">Experimental Dynamics</span>
+<span class="tag">Computational Modeling</span>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<div class="contact-panel">
+
+<div class="eyebrow">
+Professional & Research Opportunities
+</div>
+
+<h2>Let's Connect</h2>
+
+<p>
+I welcome opportunities in mechanical engineering,
+robotics, mechatronics, automotive engineering,
+battery systems, controls, automation, research
+and development, and doctoral research.
+</p>
+
+<p>
+I am also interested in interdisciplinary research
+collaborations and innovative engineering projects.
+</p>
+
+<p>
+<strong>Location:</strong> Flint, Michigan, United States
+</p>
+
+<p>
+<strong>Email:</strong> kadarimilan23@gmail.com
+</p>
+
+<div class="buttons">
+
+<a class="button gold"
+href="mailto:kadarimilan23@gmail.com">
+Contact Me
+</a>
+
+<a class="button outline"
+href="Milan_Kadari_Public_CV.pdf"
+target="_blank">
+View Curriculum Vitae
+</a>
+
+<a class="button outline"
+href="https://www.linkedin.com/in/milan-kadari"
+target="_blank">
+LinkedIn
+</a>
+
+<a class="button outline"
+href="https://scholar.google.com/citations?user=LDvxVpYAAAAJ"
+target="_blank">
+Google Scholar
+</a>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+
+<p>
+&copy; <span id="year">2026</span> Milan Kadari.
+All rights reserved.
+</p>
+
+<p>
+Mechanical Engineering · Robotics · Energy Systems · Research
+</p>
+
+<p>
+Hosted on GitHub Pages |
+<a href="#home">Back to Top</a>
+</p>
+
+</footer>
+
+<script>
+
+function filterProjects(category, button) {
+
+  document.querySelectorAll('.project').forEach(project => {
+
+    const categories = project.dataset.category.split(' ');
+
+    if (category === 'all' || categories.includes(category)) {
+      project.classList.remove('hidden');
+    } else {
+      project.classList.add('hidden');
+    }
+
+  });
+
+  document.querySelectorAll('.filter').forEach(filter => {
+    filter.classList.remove('active');
+  });
+
+  button.classList.add('active');
+}
+
+document.getElementById('year').textContent =
+new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
